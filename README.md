@@ -40,7 +40,7 @@ open_to: Internships and collaborations
 ![Stats](./profile/stats.svg)
 ![Top languages](./profile/top-langs.svg)
 
-<img width="100%" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/snake.svg" alt="Snake eating my contributions"/>
+<img width="100%" src="https://raw.githubusercontent.com/hasaanology/hasaanology/output/snake.svg" alt="Snake eating my contributions"/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:00f5d4,100:6a11cb" alt=""/>
 
